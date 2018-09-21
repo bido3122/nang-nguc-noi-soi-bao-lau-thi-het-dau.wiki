@@ -1,10 +1,10 @@
-**Hỏi**:  Chào bác sĩ ! Em là một cô gái có “2 lưng” ạ, em thì rất hòa đồng vui  vẻ với mọi người, nhưng nhiều khi cảm thấy sao số phận lại bất công với  em đến thế, gương mặt em không đến nỗi xấu nhưng vòng một lại quá  phẳng . Em đã tìm hiểu về phẫu thuật nâng ngực và cũng nắm được một số  thông tin cần thiết, nhưng có điều em vẫn chưa rõ là sau khi [https://medium.com/@marketing.ngomonghung/nang-nguc-noi-soi-bao-lau-thi-het-dau-9e0745a0e775](nâng ngực nội soi bao lâu thì hết đau) ![](http://ngomonghung.vn/wp-content/themes/Newspaper/images/dauhoi.gif/) ạ? Em muốn sớm trở lại công việc thường ngày  chứ nghỉ lâu quá sợ sếp k cho. Mong bác sĩ tư vấn giúp em. (Nguyễn Thị  Huyền — Di Linh, Lâm Đồng)
+**Hỏi**:  Chào bác sĩ ! Em là một cô gái có “2 lưng” ạ, em thì rất hòa đồng vui  vẻ với mọi người, nhưng nhiều khi cảm thấy sao số phận lại bất công với  em đến thế, gương mặt em không đến nỗi xấu nhưng vòng một lại quá  phẳng . Em đã tìm hiểu về phẫu thuật nâng ngực và cũng nắm được một số  thông tin cần thiết, nhưng có điều em vẫn chưa rõ là sau khi [Nâng ngực nội soi bao lâu thì hết đau](https://medium.com/@marketing.ngomonghung/nang-nguc-noi-soi-bao-lau-thi-het-dau-9e0745a0e775) ![](http://ngomonghung.vn/wp-content/themes/Newspaper/images/dauhoi.gif/) ạ? Em muốn sớm trở lại công việc thường ngày  chứ nghỉ lâu quá sợ sếp k cho. Mong bác sĩ tư vấn giúp em. (Nguyễn Thị  Huyền — Di Linh, Lâm Đồng)
 
 Bác  sĩ Ngô Mộng Hùng trả lời: Chào Huyền! Cảm ơn bạn đã tin tưởng gửi câu  hỏi về hộp mail của Thẩm mỹ viện Bác sĩ Ngô Mộng Hùng. Nâng ngực nội soi  là phương pháp tăng kích thước vòng 1 hiệu quả nhất hiện nay... Kỹ  thuật này được thực hiện với máy nội soi hiện đại, để bác sĩ đặt túi  ngực chuẩn xác nhất. Bạn có thể tham khảo một số hình khách hàng nâng  ngực để hình dung hiệu quả mà phương pháp này mang lại.
 
 ## Vậy nâng ngực nội soi bao lâu thì hết đau bác sĩ?
 
-Theo  ý kiến của Bác sĩ Ngô Mộng Hùng, **[https://medium.com/@marketing.ngomonghung/nang-nguc-noi-soi-4b13e27b4be5](nâng ngực nội soi)** ![](http://ngomonghung.net/wp-content/uploads/2018/04/new.gif/) bao lâu thì hết đau  còn phụ thuộc vào cơ địa của từng người cũng như cách chăm sóc và nghỉ  ngơi sau hậu phẫu.
+Theo  ý kiến của Bác sĩ Ngô Mộng Hùng, [nâng ngực nội soi](https://medium.com/@marketing.ngomonghung/nang-nguc-noi-soi-4b13e27b4be5) ![](http://ngomonghung.net/wp-content/uploads/2018/04/new.gif/) bao lâu thì hết đau  còn phụ thuộc vào cơ địa của từng người cũng như cách chăm sóc và nghỉ  ngơi sau hậu phẫu.
 
 Sau  cuộc đại phẫu nâng ngực, bạn có thể sẽ bị đau trong một vài ngày đầu,  có thể tập trung chủ yếu là ở ngực, cơ thể mệt mỏi sau cuộc đại phẫu.  Lúc này bạn cần nghỉ ngơi và thư giãn để cơ thể mau chóng phục hồi.  Thông thường thì sau khoảng 7 ngày là bạn đã được cắt chỉ và hoàn toàn  hồi phục sau ~ 1 tháng. Như vậy bạn Huyền đã giải đáp được băn khoăn  nâng ngực nội soi bao lâu thì hết đau rồi đúng không nào.
 
@@ -37,4 +37,4 @@ Thời gian làm việc: Từ 8h — 17h (Tất cả các ngày trong tuần
 Website: benhviennangngucdep.com
 Hotline: 093 300 1 300
 
-Xem thêm: https://benhviennangngucdep.comnâng ngực 
+Xem thêm: [Nâng ngực](https://benhviennangngucdep.com) 
